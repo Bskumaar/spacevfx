@@ -39,6 +39,26 @@ const Footer = () => {
     { icon: Instagram, url: '#', name: 'Instagram' },
     { icon: Linkedin, url: '#', name: 'LinkedIn' }
   ]
+  const contactInfo = [
+  {
+    icon: Mail,
+    title: 'Email Us',
+    details: 'your-email@yourcompany.com', // ← Update this
+    description: 'Send us an email anytime'
+  },
+  {
+    icon: Phone,
+    title: 'Call Us', 
+    details: '+1 (555) 123-4567', // ← Update this
+    description: 'Mon-Fri from 9am to 6pm'
+  },
+  {
+    icon: MapPin,
+    title: 'Visit Us',
+    details: 'Your Studio Address', // ← Update this
+    description: 'City, State ZIP Code'
+  }
+]
 
   return (
     <footer className="relative bg-black border-t border-white/10">
@@ -129,6 +149,7 @@ const Footer = () => {
             </motion.div>
 
             {/* Contact Info */}
+            
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}

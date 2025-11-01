@@ -139,5 +139,13 @@ const Home = () => {
     </div>
   )
 }
+<video 
+  autoPlay 
+  muted 
+  loop 
+  className="absolute inset-0 w-full h-full object-cover opacity-20"
+>
+  <source src="/videos/space-background.mp4" type="video/mp4" />
+</video>
 
 export default Home

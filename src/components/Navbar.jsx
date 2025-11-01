@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu, X, Rocket } from 'lucide-react'
 
+
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
@@ -17,13 +18,14 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
-  const navItems = [
-    { name: 'Home', path: '/' },
-    { name: 'Services', path: '/services' },
-    { name: 'Portfolio', path: '/portfolio' },
-    { name: 'About', path: '/about' },
-    { name: 'Contact', path: '/contact' },
-  ]
+const navItems = [
+  { name: 'Home', path: '/' },
+  { name: 'Services', path: '/services' },
+  { name: 'Portfolio', path: '/portfolio' },
+  { name: 'About', path: '/about' },
+  { name: 'Contact', path: '/contact' },
+];
+
 
   return (
     <motion.nav
@@ -51,26 +53,29 @@ const Navbar = () => {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            {navItems.map((item) => (
-              <Link
-                key={item.name}
-                to={item.path}
-                className={`relative px-4 py-2 transition-all duration-300 group ${
-                  location.pathname === item.path
-                    ? 'text-blue-400'
-                    : 'text-gray-300 hover:text-white'
-                }`}
-              >
-                {item.name}
-                {location.pathname === item.path && (
-                  <motion.div
-                    layoutId="navbar-indicator"
-                    className="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-blue-400 to-purple-600"
-                  />
-                )}
-                <div className="absolute inset-0 bg-gradient-to-r from-blue-400/10 to-purple-600/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              </Link>
-            ))}
+            
+{navItems.map((item) => (
+  <Link
+    key={item.name}
+    to={item.path}
+    className={`relative px-4 py-2 transition-all duration-300 group ${
+      location.pathname === item.path
+        ? 'text-blue-400'
+        : 'text-gray-300 hover:text-white'
+    }`}
+  >
+    {item.name}
+    {location.pathname === item.path && (
+      <motion.div
+        layoutId="navbar-indicator"
+        className="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-blue-400 to-purple-600"
+      />
+    )}
+    <div className="absolute inset-0 bg-gradient-to-r from-blue-400/10 to-purple-600/10 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+  </Link>
+))}
+
+          
           </div>
 
           {/* CTA Button */}

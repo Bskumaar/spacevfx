@@ -12,51 +12,16 @@ import {
 import ParticleEffect from '../components/animations/ParticleEffect'
 
 const Services = () => {
-  const services = [
-    {
-      icon: Film,
-      title: 'Film VFX',
-      description: 'Hollywood-quality visual effects for feature films, commercials, and music videos.',
-      features: ['Compositing', 'Green Screen', 'Particle Effects', '3D Integration'],
-      color: 'from-blue-500 to-cyan-500'
-    },
-    {
-      icon: GamepadIcon,
-      title: 'Game VFX',
-      description: 'Real-time visual effects for games that enhance gameplay and immersion.',
-      features: ['Shader Effects', 'Particle Systems', 'Magic Effects', 'Environmental VFX'],
-      color: 'from-purple-500 to-pink-500'
-    },
-    {
-      icon: Satellite,
-      title: 'Space VFX',
-      description: 'Realistic space environments, planetary systems, and cosmic phenomena.',
-      features: ['Nebula Creation', 'Planet Design', 'Asteroid Fields', 'Space Battles'],
-      color: 'from-indigo-500 to-blue-500'
-    },
-    {
-      icon: Zap,
-      title: 'Energy Effects',
-      description: 'Dynamic energy, electricity, and supernatural power visualizations.',
-      features: ['Lightning', 'Energy Fields', 'Force Fields', 'Power Auras'],
-      color: 'from-yellow-500 to-orange-500'
-    },
-    {
-      icon: Sparkles,
-      title: 'Magic & Fantasy',
-      description: 'Enchanting magical effects and fantasy creature visualizations.',
-      features: ['Spell Casting', 'Magical Creatures', 'Enchantments', 'Mystical Environments'],
-      color: 'from-pink-500 to-rose-500'
-    },
-    {
-      icon: Cloud,
-      title: 'Environmental FX',
-      description: 'Realistic weather, natural phenomena, and environmental effects.',
-      features: ['Weather Systems', 'Ocean Effects', 'Fire & Smoke', 'Destruction'],
-      color: 'from-green-500 to-emerald-500'
-    }
-  ]
-
+const services = [
+  {
+    icon: Film,
+    title: 'Your Specialized Service',
+    description: 'Detailed description of what you actually offer',
+    features: ['Your Feature 1', 'Your Feature 2', 'Your Feature 3'],
+    color: 'from-blue-500 to-cyan-500'
+  },
+  // Update other services...
+]
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {

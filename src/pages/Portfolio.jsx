@@ -17,67 +17,19 @@ const Portfolio = () => {
   ]
 
   const projects = [
-    {
-      id: 1,
-      title: 'Galactic Odyssey',
-      category: 'film',
-      description: 'Feature film space battle sequences with realistic nebula and planetary environments.',
-      image: '/api/placeholder/800/600',
-      video: '#',
-      features: ['Space Battles', 'Nebula Effects', 'Planet Design'],
-      year: '2023'
-    },
-    {
-      id: 2,
-      title: 'Cyber Revolution',
-      category: 'game',
-      description: 'Real-time VFX for AAA game title featuring cyberpunk environments and energy effects.',
-      image: '/api/placeholder/800/600',
-      video: '#',
-      features: ['Energy Effects', 'Neon Glows', 'Holograms'],
-      year: '2023'
-    },
-    {
-      id: 3,
-      title: 'Cosmic Explorers',
-      category: 'space',
-      description: 'Documentary series VFX showcasing realistic space phenomena and planetary systems.',
-      image: '/api/placeholder/800/600',
-      video: '#',
-      features: ['Black Holes', 'Asteroid Fields', 'Solar Flares'],
-      year: '2022'
-    },
-    {
-      id: 4,
-      title: 'Nova Energy',
-      category: 'commercial',
-      description: 'Commercial spot featuring magical energy effects and product visualization.',
-      image: '/api/placeholder/800/600',
-      video: '#',
-      features: ['Product VFX', 'Energy Orbs', 'Magical Effects'],
-      year: '2022'
-    },
-    {
-      id: 5,
-      title: 'Ancient Magic',
-      category: 'game',
-      description: 'Fantasy game VFX with magical spell effects and enchanted environments.',
-      image: '/api/placeholder/800/600',
-      video: '#',
-      features: ['Spell Casting', 'Magical Creatures', 'Enchanted Forests'],
-      year: '2021'
-    },
-    {
-      id: 6,
-      title: 'Deep Space',
-      category: 'film',
-      description: 'Sci-fi film featuring advanced spacecraft and interstellar travel effects.',
-      image: '/api/placeholder/800/600',
-      video: '#',
-      features: ['Warp Speed', 'Alien Worlds', 'Spacecraft Design'],
-      year: '2021'
-    }
-  ]
+  {
+    id: 1,
+    title: 'Your Project Name',
+    category: 'film',
+    description: 'Brief description of your amazing VFX work',
+    image: '/images/your-project-1.jpg', // Add real images
+    video: '#', // Add actual video links
+    features: ['Feature 1', 'Feature 2', 'Feature 3'],
+    year: '2024',
+    client: 'Client Name' // Add this field
+  },
+  // Add more real projects...
+]
 
   const filteredProjects = selectedCategory === 'all' 
     ? projects 
