@@ -1,5 +1,4 @@
 // tailwind.config.js
-/** @type {import('tailwindcss').Config} */
 export default {
   content: [
     "./index.html",
@@ -7,29 +6,28 @@ export default {
   ],
   theme: {
     extend: {
+      colors: {
+        'neon-cyan': '#00ffff',
+        'neon-violet': '#7f00ff',
+        'neon-orange': '#ff6a00',
+      },
+      fontFamily: {
+        'orbitron': ['Orbitron', 'sans-serif'],
+        'poppins': ['Poppins', 'sans-serif'],
+      },
       animation: {
-        'float': 'float 6s ease-in-out infinite',
         'glow': 'glow 2s ease-in-out infinite alternate',
-        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'float': 'float 6s ease-in-out infinite',
       },
       keyframes: {
-        float: {
-          '0%, 100%': { transform: 'translateY(0px)' },
-          '50%': { transform: 'translateY(-20px)' },
-        },
         glow: {
-          '0%': { 
-            boxShadow: '0 0 20px rgba(59, 130, 246, 0.5)',
-            textShadow: '0 0 20px rgba(59, 130, 246, 0.5)'
-          },
-          '100%': { 
-            boxShadow: '0 0 30px rgba(59, 130, 246, 0.8), 0 0 40px rgba(147, 51, 234, 0.6)',
-            textShadow: '0 0 30px rgba(59, 130, 246, 0.8), 0 0 40px rgba(147, 51, 234, 0.6)'
-          },
+          'from': { boxShadow: '0 0 20px #00ffff' },
+          'to': { boxShadow: '0 0 30px #00ffff, 0 0 40px #00ffff' }
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-20px)' }
         }
-      },
-      backdropBlur: {
-        xs: '2px',
       }
     },
   },
